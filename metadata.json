@@ -1,0 +1,6 @@
+{
+  "name": "Spice Garden",
+  "description": "Authentic Indian Flavours, Unforgettable Experiences. Fine Indian dining, online food ordering, table reservations, and restaurant management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
